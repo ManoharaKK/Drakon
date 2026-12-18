@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import React, { useEffect, useMemo, useRef, useState } from "react";
+import sampleProducts from "./sampleProducts.json";
 
 type FilterSelectProps = {
   options: string[];
@@ -102,24 +103,31 @@ function Quickcard() {
     setLoading(true);
     setFetchError(null);
 
-    fetch("/api/products")
-      .then((res) => {
-        if (!res.ok) throw new Error("Failed to load products");
-        return res.json();
-      })
-      .then((json) => {
-        if (cancelled) return;
-        const list = json?.data;
-        setProducts(Array.isArray(list) ? list : []);
-      })
-      .catch((e) => {
-        if (!cancelled) {
-          setFetchError(e instanceof Error ? e.message : "Failed to load");
-        }
-      })
-      .finally(() => {
-        if (!cancelled) setLoading(false);
-      });
+    // Backend connection paused. Product cards read sampleProducts.json.
+    // fetch("/api/products")
+    //   .then((res) => {
+    //     if (!res.ok) throw new Error("Failed to load products");
+    //     return res.json();
+    //   })
+    //   .then((json) => {
+    //     if (cancelled) return;
+    //     const list = json?.data;
+    //     setProducts(Array.isArray(list) ? list : []);
+    //   })
+    //   .catch((e) => {
+    //     if (!cancelled) {
+    //       setFetchError(e instanceof Error ? e.message : "Failed to load");
+    //     }
+    //   })
+    //   .finally(() => {
+    //     if (!cancelled) setLoading(false);
+    //   });
+
+    const list = sampleProducts.data;
+    if (!cancelled) {
+      setProducts(Array.isArray(list) ? (list as ApiProduct[]) : []);
+      setLoading(false);
+    }
 
     return () => {
       cancelled = true;

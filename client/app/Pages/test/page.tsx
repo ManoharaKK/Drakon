@@ -1,5 +1,6 @@
 'use client';
 
+import sampleProducts from '@/app/components/Products/sampleProducts.json';
 import { useEffect, useState } from 'react';
 
 type Product = {
@@ -13,13 +14,17 @@ function AllProductsPage() {
   const [products, setProducts] = useState<Product[]>([]);
 
   useEffect(() => {
-    fetch('/api/products')
-      .then((res) => res.json())
-      .then((json) => {
-        const list = json?.data;
-        setProducts(Array.isArray(list) ? list : []);
-      })
-      .catch((err) => console.error(err));
+    // Backend connection paused. This page reads sampleProducts.json.
+    // fetch('/api/products')
+    //   .then((res) => res.json())
+    //   .then((json) => {
+    //     const list = json?.data;
+    //     setProducts(Array.isArray(list) ? list : []);
+    //   })
+    //   .catch((err) => console.error(err));
+
+    const list = sampleProducts.data;
+    setProducts(Array.isArray(list) ? list : []);
   }, []);
 
   return (
