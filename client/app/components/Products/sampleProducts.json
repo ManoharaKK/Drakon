@@ -1,0 +1,946 @@
+{
+  "success": true,
+  "count": 9,
+  "data": [
+    {
+      "specifications": {
+        "handleDiameter": "40mm",
+        "handleLength": "38cm",
+        "dimensions": "50 x 35 x 30cm",
+        "weight": "5.6kg (pair)"
+      },
+      "legalSafety": {
+        "manufacturer": "GORNATION GmbH",
+        "address": "Wienburgstraße 207, 48159 Münster, Germany",
+        "phone": "+49 251 98160998",
+        "email": "support@gornation.com",
+        "website": "https://www.gornation.com"
+      },
+      "returns": {
+        "policy": "Return within 30 days (no reason needed)",
+        "steps": [
+          "Go to Returns Portal",
+          "Enter order number and email",
+          "Receive instructions via email"
+        ],
+        "notes": [
+          "Customer covers return shipping",
+          "Use tracked shipping",
+          "Upload photo if item is damaged"
+        ]
+      },
+      "shipping": {
+        "type": "Fast & Secure Shipping",
+        "origin": "Designed in Sri Lanka",
+        "warranty": "2 Years Warranty"
+      },
+      "_id": "69cfd432224a1ebae8370dcd",
+      "name": "Kavinda Manohara",
+      "slug": "kavinda-manohara-1775227954889",
+      "category": "Calisthenics",
+      "brand": "Powertain",
+      "price": 10000,
+      "discount": 2,
+      "discountedPrice": 9800,
+      "stock": 0,
+      "rating": 0,
+      "reviewCount": 0,
+      "sku": "KAVINDA-MANOHARA-97799",
+      "tags": [
+        "calisthenics",
+        "home workout",
+        "strength"
+      ],
+      "images": [
+        "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775227946/products/1775227944328-baki-with-parallettes-max.webp.webp",
+        "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775227946/products/1775227944330-handstand-parallettes-max.webp.webp",
+        "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775227946/products/1775227944332-parallettes-max-produktfoto-3-seite.webp.webp",
+        "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775227946/products/1775227944332-handstand-push-up-parallettes-max.webp.webp",
+        "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775227947/products/1775227944335-handstand-blocks-handstand.webp.webp",
+        "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775227952/products/1775227944335-IMG_6919.JPG.webp"
+      ],
+      "thumbnail": "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775227946/products/1775227944324-parallettes-max-produktfoto-1.webp.webp",
+      "description": "Premium wooden parallettes designed for serious calisthenics athletes. Perfect for handstands, L-sits, push-ups, and planche training with maximum stability and grip.",
+      "highlights": [
+        "Optimal grip due to 40mm beech wood",
+        "Solid construction in wood & steel",
+        "Easy to store & transport",
+        "2 Parallettes with useful accessories"
+      ],
+      "productDetails": [
+        "Optimal grip during your workout due to high-quality beech wood",
+        "Your training partner for life due to durable wood/steel construction",
+        "Highest quality workmanship with non-slip feet",
+        "Includes useful tape for even better grip",
+        "Loadable up to 500 kg per pair",
+        "Easy to assemble within minutes with included tools"
+      ],
+      "careGuide": [
+        "Clean with a damp cloth only",
+        "Do not use chemical detergents",
+        "Store in a dry place",
+        "Dry immediately if exposed to moisture",
+        "Avoid contact with salt water",
+        "Clean rubber feet regularly for best grip"
+      ],
+      "inBox": [
+        "2x Parallettes MAX",
+        "1x Grip tape roll (10m)",
+        "1x Instruction manual with training guide"
+      ],
+      "documents": [
+        {
+          "name": "Training Guide PDF",
+          "url": "/docs/parallettes-guide.pdf"
+        }
+      ],
+      "relatedProducts": [
+        {
+          "id": 2,
+          "name": "Gymnastic Rings Pro",
+          "slug": "gymnastic-rings-pro"
+        },
+        {
+          "id": 3,
+          "name": "Resistance Bands Set",
+          "slug": "resistance-bands-set"
+        }
+      ],
+      "colors": [
+        "Natural Wood",
+        "Black"
+      ],
+      "isFeatured": false,
+      "inStock": true,
+      "createdAt": "2026-04-03T14:52:34.893Z",
+      "updatedAt": "2026-04-03T14:52:34.893Z",
+      "id": "69cfd432224a1ebae8370dcd",
+      "isNew": false
+    },
+    {
+      "specifications": {
+        "handleDiameter": "40mm",
+        "handleLength": "38cm",
+        "dimensions": "50 x 35 x 30cm",
+        "weight": "5.6kg (pair)"
+      },
+      "legalSafety": {
+        "manufacturer": "GORNATION GmbH",
+        "address": "Wienburgstraße 207, 48159 Münster, Germany",
+        "phone": "+49 251 98160998",
+        "email": "support@gornation.com",
+        "website": "https://www.gornation.com"
+      },
+      "returns": {
+        "policy": "Return within 30 days (no reason needed)",
+        "steps": [
+          "Go to Returns Portal",
+          "Enter order number and email",
+          "Receive instructions via email"
+        ],
+        "notes": [
+          "Customer covers return shipping",
+          "Use tracked shipping",
+          "Upload photo if item is damaged"
+        ]
+      },
+      "shipping": {
+        "type": "Fast & Secure Shipping",
+        "origin": "Designed in Sri Lanka",
+        "warranty": "2 Years Warranty"
+      },
+      "_id": "69cfaccb224a1ebae8370da2",
+      "name": "kk",
+      "slug": "kk",
+      "category": "Calisthenics",
+      "brand": "Powertain",
+      "price": 0,
+      "discount": 0,
+      "stock": 0,
+      "rating": 0,
+      "reviewCount": 0,
+      "sku": "KK-73485",
+      "tags": [
+        "calisthenics",
+        "home workout"
+      ],
+      "images": [
+        "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775217864/products/1775217862200-handstand-parallettes-max.webp.webp",
+        "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775217864/products/1775217862204-Rectangle%20435.png.webp",
+        "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775217866/products/1775217864120-Rectangle%20436.png.webp"
+      ],
+      "thumbnail": "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775217864/products/1775217862196-baki-with-parallettes-max.webp.webp",
+      "description": "Premium wooden parallettes designed for serious calisthenics athletes. Perfect for handstands, L-sits, push-ups, and planche training with maximum stability and grip.",
+      "highlights": [
+        "Optimal grip due to 40mm beech wood",
+        "Solid construction in wood & steel",
+        "Easy to store & transport",
+        "2 Parallettes with useful accessories"
+      ],
+      "productDetails": [
+        "Optimal grip during your workout due to high-quality beech wood",
+        "Your training partner for life due to durable wood/steel construction",
+        "Highest quality workmanship with non-slip feet",
+        "Includes useful tape for even better grip",
+        "Loadable up to 500 kg per pair",
+        "Easy to assemble within minutes with included tools"
+      ],
+      "careGuide": [
+        "Clean with a damp cloth only",
+        "Do not use chemical detergents",
+        "Store in a dry place",
+        "Dry immediately if exposed to moisture",
+        "Avoid contact with salt water",
+        "Clean rubber feet regularly for best grip"
+      ],
+      "inBox": [
+        "2x Parallettes MAX",
+        "1x Grip tape roll (10m)",
+        "1x Instruction manual with training guide"
+      ],
+      "documents": [
+        {
+          "name": "Training Guide PDF",
+          "url": "/docs/parallettes-guide.pdf"
+        }
+      ],
+      "relatedProducts": [
+        {
+          "id": 2,
+          "name": "Gymnastic Rings Pro",
+          "slug": "gymnastic-rings-pro"
+        },
+        {
+          "id": 3,
+          "name": "Resistance Bands Set",
+          "slug": "resistance-bands-set"
+        }
+      ],
+      "colors": [
+        "Natural Wood"
+      ],
+      "isFeatured": false,
+      "inStock": true,
+      "createdAt": "2026-04-03T12:04:27.345Z",
+      "updatedAt": "2026-04-03T12:04:27.345Z",
+      "id": "69cfaccb224a1ebae8370da2",
+      "isNew": false
+    },
+    {
+      "specifications": {
+        "handleDiameter": "40mm",
+        "handleLength": "38cm",
+        "dimensions": "50 x 35 x 30cm",
+        "weight": "5.6kg (pair)"
+      },
+      "legalSafety": {
+        "manufacturer": "GORNATION GmbH",
+        "address": "Wienburgstraße 207, 48159 Münster, Germany",
+        "phone": "+49 251 98160998",
+        "email": "support@gornation.com",
+        "website": "https://www.gornation.com"
+      },
+      "returns": {
+        "policy": "Return within 30 days (no reason needed)",
+        "steps": [
+          "Go to Returns Portal",
+          "Enter order number and email",
+          "Receive instructions via email"
+        ],
+        "notes": [
+          "Customer covers return shipping",
+          "Use tracked shipping",
+          "Upload photo if item is damaged"
+        ]
+      },
+      "shipping": {
+        "type": "Fast & Secure Shipping",
+        "origin": "Designed in Sri Lanka",
+        "warranty": "2 Years Warranty"
+      },
+      "_id": "69cfa866fc065f603f767edf",
+      "name": "Kavinda Manohara",
+      "slug": "kavinda-manohara-1775216742862",
+      "category": "Calisthenics",
+      "brand": "Powertain",
+      "price": 5000,
+      "discount": 8,
+      "discountedPrice": 4600,
+      "stock": 0,
+      "rating": 0,
+      "reviewCount": 0,
+      "sku": "KAVINDA-MANOHARA-78115",
+      "tags": [],
+      "images": [
+        "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775216741/products/1775216740230-handstand-parallettes-max.webp.webp",
+        "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775216742/products/1775216740231-handstand-push-up-parallettes-max.webp.webp",
+        "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775216741/products/1775216740232-parallettes-max-produktfoto-1.webp.webp",
+        "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775216741/products/1775216740233-artworks-000513693690-hzxiy9-t500x500.jpg.webp"
+      ],
+      "thumbnail": "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775216742/products/1775216740225-baki-with-parallettes-max.webp.webp",
+      "highlights": [
+        "Optimal grip due to 40mm beech wood",
+        "Solid construction in wood & steel",
+        "Easy to store & transport",
+        "2 Parallettes with useful accessories"
+      ],
+      "productDetails": [
+        "Optimal grip during your workout due to high-quality beech wood",
+        "Your training partner for life due to durable wood/steel construction",
+        "Highest quality workmanship with non-slip feet",
+        "Includes useful tape for even better grip",
+        "Loadable up to 500 kg per pair",
+        "Easy to assemble within minutes with included tools"
+      ],
+      "careGuide": [
+        "Clean with a damp cloth only",
+        "Do not use chemical detergents",
+        "Store in a dry place",
+        "Dry immediately if exposed to moisture",
+        "Avoid contact with salt water",
+        "Clean rubber feet regularly for best grip"
+      ],
+      "inBox": [
+        "2x Parallettes MAX",
+        "1x Grip tape roll (10m)",
+        "1x Instruction manual with training guide"
+      ],
+      "documents": [
+        {
+          "name": "Training Guide PDF",
+          "url": "/docs/parallettes-guide.pdf"
+        }
+      ],
+      "relatedProducts": [
+        {
+          "id": 2,
+          "name": "Gymnastic Rings Pro",
+          "slug": "gymnastic-rings-pro"
+        },
+        {
+          "id": 3,
+          "name": "Resistance Bands Set",
+          "slug": "resistance-bands-set"
+        }
+      ],
+      "colors": [],
+      "isFeatured": false,
+      "inStock": true,
+      "createdAt": "2026-04-03T11:45:42.867Z",
+      "updatedAt": "2026-04-03T11:45:42.867Z",
+      "id": "69cfa866fc065f603f767edf",
+      "isNew": false,
+      "description": "Premium wooden parallettes designed for serious calisthenics athletes. Perfect for handstands, L-sits, push-ups, and planche training with maximum stability and grip."
+    },
+    {
+      "specifications": {
+        "handleDiameter": "40mm",
+        "handleLength": "38cm",
+        "dimensions": "50 x 35 x 30cm",
+        "weight": "5.6kg (pair)"
+      },
+      "legalSafety": {
+        "manufacturer": "GORNATION GmbH",
+        "address": "Wienburgstraße 207, 48159 Münster, Germany",
+        "phone": "+49 251 98160998",
+        "email": "support@gornation.com",
+        "website": "https://www.gornation.com"
+      },
+      "returns": {
+        "policy": "Return within 30 days (no reason needed)",
+        "steps": [
+          "Go to Returns Portal",
+          "Enter order number and email",
+          "Receive instructions via email"
+        ],
+        "notes": [
+          "Customer covers return shipping",
+          "Use tracked shipping",
+          "Upload photo if item is damaged"
+        ]
+      },
+      "shipping": {
+        "type": "Fast & Secure Shipping",
+        "origin": "Designed in Sri Lanka",
+        "warranty": "2 Years Warranty"
+      },
+      "_id": "69cf8db8d611264c99f996c6",
+      "name": "ww",
+      "slug": "ww",
+      "category": "Calisthenics",
+      "brand": "Powertain",
+      "price": 0,
+      "discount": 0,
+      "stock": 0,
+      "rating": 0,
+      "reviewCount": 0,
+      "sku": "WW-99425",
+      "tags": [],
+      "images": [],
+      "thumbnail": "",
+      "description": "Premium wooden parallettes designed for serious calisthenics athletes. Perfect for handstands, L-sits, push-ups, and planche training with maximum stability and grip.",
+      "highlights": [
+        "Optimal grip due to 40mm beech wood",
+        "Solid construction in wood & steel",
+        "Easy to store & transport",
+        "2 Parallettes with useful accessories"
+      ],
+      "productDetails": [
+        "Optimal grip during your workout due to high-quality beech wood",
+        "Your training partner for life due to durable wood/steel construction",
+        "Highest quality workmanship with non-slip feet",
+        "Includes useful tape for even better grip",
+        "Loadable up to 500 kg per pair",
+        "Easy to assemble within minutes with included tools"
+      ],
+      "careGuide": [
+        "Clean with a damp cloth only",
+        "Do not use chemical detergents",
+        "Store in a dry place",
+        "Dry immediately if exposed to moisture",
+        "Avoid contact with salt water",
+        "Clean rubber feet regularly for best grip"
+      ],
+      "inBox": [
+        "2x Parallettes MAX",
+        "1x Grip tape roll (10m)",
+        "1x Instruction manual with training guide"
+      ],
+      "documents": [
+        {
+          "name": "Training Guide PDF",
+          "url": "/docs/parallettes-guide.pdf"
+        }
+      ],
+      "relatedProducts": [
+        {
+          "id": 2,
+          "name": "Gymnastic Rings Pro",
+          "slug": "gymnastic-rings-pro"
+        },
+        {
+          "id": 3,
+          "name": "Resistance Bands Set",
+          "slug": "resistance-bands-set"
+        }
+      ],
+      "colors": [],
+      "isFeatured": false,
+      "inStock": true,
+      "createdAt": "2026-04-03T09:51:52.276Z",
+      "updatedAt": "2026-04-03T09:51:52.276Z",
+      "id": "69cf8db8d611264c99f996c6",
+      "isNew": false
+    },
+    {
+      "specifications": {
+        "handleDiameter": "40mm",
+        "handleLength": "38cm",
+        "dimensions": "50 x 35 x 30cm",
+        "weight": "5.6kg (pair)"
+      },
+      "legalSafety": {
+        "manufacturer": "GORNATION GmbH",
+        "address": "Wienburgstraße 207, 48159 Münster, Germany",
+        "phone": "+49 251 98160998",
+        "email": "support@gornation.com",
+        "website": "https://www.gornation.com"
+      },
+      "returns": {
+        "policy": "Return within 30 days (no reason needed)",
+        "steps": [
+          "Go to Returns Portal",
+          "Enter order number and email",
+          "Receive instructions via email"
+        ],
+        "notes": [
+          "Customer covers return shipping",
+          "Use tracked shipping",
+          "Upload photo if item is damaged"
+        ]
+      },
+      "shipping": {
+        "type": "Fast & Secure Shipping",
+        "origin": "Designed in Sri Lanka",
+        "warranty": "2 Years Warranty"
+      },
+      "_id": "69ce8b446dbbb8e26873d690",
+      "name": "Workout Rings set",
+      "slug": "workout-rings-set",
+      "category": "Calisthenics",
+      "brand": "Powertain",
+      "price": 15000,
+      "discount": 10,
+      "discountedPrice": 13500,
+      "stock": 10,
+      "rating": 0,
+      "reviewCount": 0,
+      "sku": "WORKOUT-RINGS-SET-79077",
+      "tags": [
+        "calisthenics",
+        "home workout",
+        "parallettes",
+        "strength",
+        "handstand"
+      ],
+      "images": [
+        "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775143745/products/1775143743776-handstand-push-up-parallettes-max.webp.webp",
+        "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775143746/products/1775143743778-Rectangle%20435.png.webp",
+        "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775143747/products/1775143745631-artworks-000513693690-hzxiy9-t500x500.jpg.webp",
+        "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775143747/products/1775143745636-Rectangle%20436.png.webp",
+        "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775143747/products/1775143747092-baki-with-parallettes-max.webp.webp",
+        "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775143747/products/1775143747097-handstand-parallettes-max.webp.webp"
+      ],
+      "thumbnail": "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775143745/products/1775143743766-baki-with-parallettes-max.webp.webp",
+      "description": "Premium wooden parallettes designed for serious calisthenics athletes. Perfect for handstands, L-sits, push-ups, and planche training with maximum stability and grip.",
+      "highlights": [
+        "Optimal grip due to 40mm beech wood",
+        "Solid construction in wood & steel",
+        "Easy to store & transport",
+        "2 Parallettes with useful accessories"
+      ],
+      "productDetails": [
+        "Optimal grip during your workout due to high-quality beech wood",
+        "Your training partner for life due to durable wood/steel construction",
+        "Highest quality workmanship with non-slip feet",
+        "Includes useful tape for even better grip",
+        "Loadable up to 500 kg per pair",
+        "Easy to assemble within minutes with included tools"
+      ],
+      "careGuide": [
+        "Clean with a damp cloth only",
+        "Do not use chemical detergents",
+        "Store in a dry place",
+        "Dry immediately if exposed to moisture",
+        "Avoid contact with salt water",
+        "Clean rubber feet regularly for best grip"
+      ],
+      "inBox": [
+        "2x Parallettes MAX",
+        "1x Grip tape roll (10m)",
+        "1x Instruction manual with training guide"
+      ],
+      "documents": [
+        {
+          "name": "Training Guide PDF",
+          "url": "/docs/parallettes-guide.pdf"
+        }
+      ],
+      "relatedProducts": [
+        {
+          "id": 2,
+          "name": "Gymnastic Rings Pro",
+          "slug": "gymnastic-rings-pro"
+        },
+        {
+          "id": 3,
+          "name": "Resistance Bands Set",
+          "slug": "resistance-bands-set"
+        }
+      ],
+      "colors": [
+        "Black"
+      ],
+      "isFeatured": true,
+      "inStock": true,
+      "createdAt": "2026-04-02T15:29:08.658Z",
+      "updatedAt": "2026-04-02T15:29:08.658Z",
+      "id": "69ce8b446dbbb8e26873d690",
+      "isNew": false
+    },
+    {
+      "specifications": {
+        "handleDiameter": "40mm",
+        "handleLength": "38cm",
+        "dimensions": "50 x 35 x 30cm",
+        "weight": "5.6kg (pair)"
+      },
+      "legalSafety": {
+        "manufacturer": "GORNATION GmbH",
+        "address": "Wienburgstraße 207, 48159 Münster, Germany",
+        "phone": "+49 251 98160998",
+        "email": "support@gornation.com",
+        "website": "https://www.gornation.com"
+      },
+      "returns": {
+        "policy": "Return within 30 days (no reason needed)",
+        "steps": [
+          "Go to Returns Portal",
+          "Enter order number and email",
+          "Receive instructions via email"
+        ],
+        "notes": [
+          "Customer covers return shipping",
+          "Use tracked shipping",
+          "Upload photo if item is damaged"
+        ]
+      },
+      "shipping": {
+        "type": "Fast & Secure Shipping",
+        "origin": "Designed in Sri Lanka",
+        "warranty": "2 Years Warranty"
+      },
+      "_id": "69ce4e8c8a15c2b57c09582f",
+      "name": "jfj",
+      "slug": "jfj",
+      "price": 0,
+      "discount": 0,
+      "stock": 0,
+      "rating": 0,
+      "reviewCount": 0,
+      "tags": [],
+      "images": [
+        "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775128203/products/1775128201741-handstand-push-up-parallettes-max.webp.webp"
+      ],
+      "thumbnail": "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775128203/products/1775128201741-handstand-push-up-parallettes-max.webp.webp",
+      "description": "Premium wooden parallettes designed for serious calisthenics athletes. Perfect for handstands, L-sits, push-ups, and planche training with maximum stability and grip.",
+      "highlights": [
+        "Optimal grip due to 40mm beech wood",
+        "Solid construction in wood & steel",
+        "Easy to store & transport",
+        "2 Parallettes with useful accessories"
+      ],
+      "productDetails": [
+        "Optimal grip during your workout due to high-quality beech wood",
+        "Your training partner for life due to durable wood/steel construction",
+        "Highest quality workmanship with non-slip feet",
+        "Includes useful tape for even better grip",
+        "Loadable up to 500 kg per pair",
+        "Easy to assemble within minutes with included tools"
+      ],
+      "careGuide": [
+        "Clean with a damp cloth only",
+        "Do not use chemical detergents",
+        "Store in a dry place",
+        "Dry immediately if exposed to moisture",
+        "Avoid contact with salt water",
+        "Clean rubber feet regularly for best grip"
+      ],
+      "inBox": [
+        "2x Parallettes MAX",
+        "1x Grip tape roll (10m)",
+        "1x Instruction manual with training guide"
+      ],
+      "documents": [
+        {
+          "name": "Training Guide PDF",
+          "url": "/docs/parallettes-guide.pdf"
+        }
+      ],
+      "relatedProducts": [
+        {
+          "id": 2,
+          "name": "Gymnastic Rings Pro",
+          "slug": "gymnastic-rings-pro"
+        },
+        {
+          "id": 3,
+          "name": "Resistance Bands Set",
+          "slug": "resistance-bands-set"
+        }
+      ],
+      "colors": [],
+      "isFeatured": false,
+      "inStock": true,
+      "createdAt": "2026-04-02T11:10:04.268Z",
+      "updatedAt": "2026-04-02T11:10:04.268Z",
+      "id": "69ce4e8c8a15c2b57c09582f",
+      "isNew": false
+    },
+    {
+      "specifications": {
+        "handleDiameter": "40mm",
+        "handleLength": "38cm",
+        "dimensions": "50 x 35 x 30cm",
+        "weight": "5.6kg (pair)"
+      },
+      "legalSafety": {
+        "manufacturer": "GORNATION GmbH",
+        "address": "Wienburgstraße 207, 48159 Münster, Germany",
+        "phone": "+49 251 98160998",
+        "email": "support@gornation.com",
+        "website": "https://www.gornation.com"
+      },
+      "returns": {
+        "policy": "Return within 30 days (no reason needed)",
+        "steps": [
+          "Go to Returns Portal",
+          "Enter order number and email",
+          "Receive instructions via email"
+        ],
+        "notes": [
+          "Customer covers return shipping",
+          "Use tracked shipping",
+          "Upload photo if item is damaged"
+        ]
+      },
+      "shipping": {
+        "type": "Fast & Secure Shipping",
+        "origin": "Designed in Sri Lanka",
+        "warranty": "2 Years Warranty"
+      },
+      "_id": "69ce4de98a15c2b57c09582d",
+      "name": "mm",
+      "slug": "mm",
+      "price": 0,
+      "discount": 0,
+      "stock": 0,
+      "rating": 0,
+      "reviewCount": 0,
+      "tags": [],
+      "images": [
+        "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775128040/products/1775128038485-baki-with-parallettes-max.webp.webp"
+      ],
+      "thumbnail": "https://res.cloudinary.com/dnrq05mvn/image/upload/v1775128040/products/1775128038485-baki-with-parallettes-max.webp.webp",
+      "description": "Premium wooden parallettes designed for serious calisthenics athletes. Perfect for handstands, L-sits, push-ups, and planche training with maximum stability and grip.",
+      "highlights": [
+        "Optimal grip due to 40mm beech wood",
+        "Solid construction in wood & steel",
+        "Easy to store & transport",
+        "2 Parallettes with useful accessories"
+      ],
+      "productDetails": [
+        "Optimal grip during your workout due to high-quality beech wood",
+        "Your training partner for life due to durable wood/steel construction",
+        "Highest quality workmanship with non-slip feet",
+        "Includes useful tape for even better grip",
+        "Loadable up to 500 kg per pair",
+        "Easy to assemble within minutes with included tools"
+      ],
+      "careGuide": [
+        "Clean with a damp cloth only",
+        "Do not use chemical detergents",
+        "Store in a dry place",
+        "Dry immediately if exposed to moisture",
+        "Avoid contact with salt water",
+        "Clean rubber feet regularly for best grip"
+      ],
+      "inBox": [
+        "2x Parallettes MAX",
+        "1x Grip tape roll (10m)",
+        "1x Instruction manual with training guide"
+      ],
+      "documents": [
+        {
+          "name": "Training Guide PDF",
+          "url": "/docs/parallettes-guide.pdf"
+        }
+      ],
+      "relatedProducts": [
+        {
+          "id": 2,
+          "name": "Gymnastic Rings Pro",
+          "slug": "gymnastic-rings-pro"
+        },
+        {
+          "id": 3,
+          "name": "Resistance Bands Set",
+          "slug": "resistance-bands-set"
+        }
+      ],
+      "colors": [],
+      "isFeatured": false,
+      "inStock": true,
+      "createdAt": "2026-04-02T11:07:21.065Z",
+      "updatedAt": "2026-04-02T11:07:21.065Z",
+      "id": "69ce4de98a15c2b57c09582d",
+      "isNew": false
+    },
+    {
+      "specifications": {
+        "handleDiameter": "40mm",
+        "handleLength": "38cm",
+        "dimensions": "50 x 35 x 30cm",
+        "weight": "5.6kg (pair)"
+      },
+      "legalSafety": {
+        "manufacturer": "GORNATION GmbH",
+        "address": "Wienburgstraße 207, 48159 Münster, Germany",
+        "phone": "+49 251 98160998",
+        "email": "support@gornation.com",
+        "website": "https://www.gornation.com"
+      },
+      "returns": {
+        "policy": "Return within 30 days (no reason needed)",
+        "steps": [
+          "Go to Returns Portal",
+          "Enter order number and email",
+          "Receive instructions via email"
+        ],
+        "notes": [
+          "Customer covers return shipping",
+          "Use tracked shipping",
+          "Upload photo if item is damaged"
+        ]
+      },
+      "shipping": {
+        "type": "Fast & Secure Shipping",
+        "origin": "Designed in Sri Lanka",
+        "warranty": "2 Years Warranty"
+      },
+      "_id": "69ce4d6a9c7dee01f15720cb",
+      "name": "dfd",
+      "slug": "dfd",
+      "price": 0,
+      "discount": 0,
+      "stock": 0,
+      "rating": 0,
+      "reviewCount": 0,
+      "tags": [],
+      "images": [],
+      "thumbnail": "",
+      "description": "Premium wooden parallettes designed for serious calisthenics athletes. Perfect for handstands, L-sits, push-ups, and planche training with maximum stability and grip.",
+      "highlights": [
+        "Optimal grip due to 40mm beech wood",
+        "Solid construction in wood & steel",
+        "Easy to store & transport",
+        "2 Parallettes with useful accessories"
+      ],
+      "productDetails": [
+        "Optimal grip during your workout due to high-quality beech wood",
+        "Your training partner for life due to durable wood/steel construction",
+        "Highest quality workmanship with non-slip feet",
+        "Includes useful tape for even better grip",
+        "Loadable up to 500 kg per pair",
+        "Easy to assemble within minutes with included tools"
+      ],
+      "careGuide": [
+        "Clean with a damp cloth only",
+        "Do not use chemical detergents",
+        "Store in a dry place",
+        "Dry immediately if exposed to moisture",
+        "Avoid contact with salt water",
+        "Clean rubber feet regularly for best grip"
+      ],
+      "inBox": [
+        "2x Parallettes MAX",
+        "1x Grip tape roll (10m)",
+        "1x Instruction manual with training guide"
+      ],
+      "documents": [
+        {
+          "name": "Training Guide PDF",
+          "url": "/docs/parallettes-guide.pdf"
+        }
+      ],
+      "relatedProducts": [
+        {
+          "id": 2,
+          "name": "Gymnastic Rings Pro",
+          "slug": "gymnastic-rings-pro"
+        },
+        {
+          "id": 3,
+          "name": "Resistance Bands Set",
+          "slug": "resistance-bands-set"
+        }
+      ],
+      "colors": [],
+      "isFeatured": false,
+      "inStock": true,
+      "createdAt": "2026-04-02T11:05:14.483Z",
+      "updatedAt": "2026-04-02T11:05:14.483Z",
+      "id": "69ce4d6a9c7dee01f15720cb",
+      "isNew": false
+    },
+    {
+      "specifications": {
+        "handleDiameter": "40mm",
+        "handleLength": "38cm",
+        "dimensions": "50 x 35 x 30cm",
+        "weight": "5.6kg (pair)"
+      },
+      "legalSafety": {
+        "manufacturer": "GORNATION GmbH",
+        "address": "Wienburgstraße 207, 48159 Münster, Germany",
+        "phone": "+49 251 98160998",
+        "email": "support@gornation.com",
+        "website": "https://www.gornation.com"
+      },
+      "returns": {
+        "policy": "Return within 30 days (no reason needed)",
+        "steps": [
+          "Go to Returns Portal",
+          "Enter order number and email",
+          "Receive instructions via email"
+        ],
+        "notes": [
+          "Customer covers return shipping",
+          "Use tracked shipping",
+          "Upload photo if item is damaged"
+        ]
+      },
+      "shipping": {
+        "type": "Fast & Secure Shipping",
+        "origin": "Designed in Sri Lanka",
+        "warranty": "2 Years Warranty"
+      },
+      "_id": "69ce4091d978b340ff74a044",
+      "name": "Kavinda Manohara",
+      "slug": "kavinda-manohara",
+      "category": "",
+      "brand": "carnage",
+      "price": 0,
+      "discount": 0,
+      "stock": 0,
+      "rating": 0,
+      "reviewCount": 0,
+      "sku": "",
+      "tags": [],
+      "images": [],
+      "description": "Premium wooden parallettes designed for serious calisthenics athletes. Perfect for handstands, L-sits, push-ups, and planche training with maximum stability and grip.",
+      "highlights": [
+        "Optimal grip due to 40mm beech wood",
+        "Solid construction in wood & steel",
+        "Easy to store & transport",
+        "2 Parallettes with useful accessories"
+      ],
+      "productDetails": [
+        "Optimal grip during your workout due to high-quality beech wood",
+        "Your training partner for life due to durable wood/steel construction",
+        "Highest quality workmanship with non-slip feet",
+        "Includes useful tape for even better grip",
+        "Loadable up to 500 kg per pair",
+        "Easy to assemble within minutes with included tools"
+      ],
+      "careGuide": [
+        "Clean with a damp cloth only",
+        "Do not use chemical detergents",
+        "Store in a dry place",
+        "Dry immediately if exposed to moisture",
+        "Avoid contact with salt water",
+        "Clean rubber feet regularly for best grip"
+      ],
+      "inBox": [
+        "2x Parallettes MAX",
+        "1x Grip tape roll (10m)",
+        "1x Instruction manual with training guide"
+      ],
+      "documents": [
+        {
+          "name": "Training Guide PDF",
+          "url": "/docs/parallettes-guide.pdf"
+        }
+      ],
+      "relatedProducts": [
+        {
+          "id": 2,
+          "name": "Gymnastic Rings Pro",
+          "slug": "gymnastic-rings-pro"
+        },
+        {
+          "id": 3,
+          "name": "Resistance Bands Set",
+          "slug": "resistance-bands-set"
+        }
+      ],
+      "colors": [],
+      "isFeatured": false,
+      "inStock": true,
+      "createdAt": "2026-04-02T10:10:25.764Z",
+      "updatedAt": "2026-04-02T10:10:25.764Z",
+      "id": "69ce4091d978b340ff74a044",
+      "isNew": false
+    }
+  ]
+}

@@ -8,6 +8,7 @@ import Quickcard from "@/app/components/Products/Quickcard";
 import Section07 from "@/app/components/sections/home/Section07";
 import Section08 from "@/app/components/sections/home/Section09";
 import Footer from "@/app/components/Footer";
+import sampleProducts from "@/app/components/Products/sampleProducts.json";
 
 /** Mirrors server `IProduct` / admin form fields from GET /api/products/:id */
 type ProductDetail = {
@@ -242,31 +243,43 @@ export default function ProductDetailPage() {
     setLoading(true);
     setError(null);
 
-    fetch(`/api/products/${encodeURIComponent(id)}`)
-      .then((res) => {
-        if (res.status === 404) throw new Error("Product not found");
-        if (!res.ok) throw new Error("Failed to load product");
-        return res.json();
-      })
-      .then((json) => {
-        if (cancelled) return;
-        const data = json?.data;
-        if (!data || typeof data !== "object") {
-          setError("Invalid response");
-          setProduct(null);
-          return;
-        }
+    // Backend connection paused. Product details read sampleProducts.json.
+    // fetch(`/api/products/${encodeURIComponent(id)}`)
+    //   .then((res) => {
+    //     if (res.status === 404) throw new Error("Product not found");
+    //     if (!res.ok) throw new Error("Failed to load product");
+    //     return res.json();
+    //   })
+    //   .then((json) => {
+    //     if (cancelled) return;
+    //     const data = json?.data;
+    //     if (!data || typeof data !== "object") {
+    //       setError("Invalid response");
+    //       setProduct(null);
+    //       return;
+    //     }
+    //     setProduct(data as ProductDetail);
+    //   })
+    //   .catch((e) => {
+    //     if (!cancelled) {
+    //       setError(e instanceof Error ? e.message : "Failed to load");
+    //       setProduct(null);
+    //     }
+    //   })
+    //   .finally(() => {
+    //     if (!cancelled) setLoading(false);
+    //   });
+
+    const data = sampleProducts.data.find((item) => item._id === id);
+    if (!cancelled) {
+      if (!data) {
+        setError("Product not found");
+        setProduct(null);
+      } else {
         setProduct(data as ProductDetail);
-      })
-      .catch((e) => {
-        if (!cancelled) {
-          setError(e instanceof Error ? e.message : "Failed to load");
-          setProduct(null);
-        }
-      })
-      .finally(() => {
-        if (!cancelled) setLoading(false);
-      });
+      }
+      setLoading(false);
+    }
 
     return () => {
       cancelled = true;

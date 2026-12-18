@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import {
@@ -65,9 +66,16 @@ function MainNav({
         <div className="flex min-w-0 justify-start">
           <Link
             href="/"
-            className="shrink-0 text-sm font-semibold tracking-wide transition-opacity hover:opacity-80 sm:text-base"
+            className="shrink-0 transition-opacity hover:opacity-80"
           >
-            DRAKON
+            <Image
+              src="/images/logo/logowhite.png"
+              alt="DRAKON"
+              width={160}
+              height={40}
+              priority
+              className="h-8 w-auto object-contain sm:h-10"
+            />
           </Link>
         </div>
         <ul className="flex items-center justify-center gap-6 text-sm font-medium sm:text-base">
@@ -129,8 +137,15 @@ function MainNav({
 
       {/* ── Mobile layout ── */}
       <div className="flex sm:hidden h-full items-center justify-between px-1">
-        <Link href="/" className="text-sm font-semibold tracking-wide transition-opacity hover:opacity-80">
-          DRAKON
+        <Link href="/" className="transition-opacity hover:opacity-80">
+          <Image
+            src="/images/logo/logowhite.png"
+            alt="DRAKON"
+            width={140}
+            height={36}
+            priority
+            className="h-8 w-auto object-contain"
+          />
         </Link>
         <div className="flex items-center gap-3">
           {isLoggedIn ? (

@@ -35,7 +35,6 @@ function Footer() {
                   Your strongest self starts here.
                 </p>
                 <div className='mt-4 flex flex-wrap items-center gap-3'>
-                  <Footerbutton />
                   <Footerbutton label='Products' href='/Pages/Products' />
                 </div>
               </div>
