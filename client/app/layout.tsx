@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { headers } from "next/headers";
 import Navbar from "./components/Navbar";
 import "./globals.css";
 
@@ -21,18 +22,20 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const holding = (await headers()).get("x-site-holding") === "1";
+
   return (
     <html
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="flex min-h-dvh flex-col">
-        <Navbar />
+        {holding ? null : <Navbar />}
         <main className="flex min-h-0 flex-1 flex-col">{children}</main>
       </body>
     </html>
